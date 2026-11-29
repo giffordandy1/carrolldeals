@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:10:00+00:00",
+ "updated": "2026-11-29T02:25:02+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -108,7 +108,7 @@
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 34,
+   "found": 31,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -116,7 +116,7 @@
   {
    "site": "Carroll County Arts Council events",
    "status": "ok",
-   "found": 17,
+   "found": 18,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 34,
+   "empty_runs": 35,
    "mapped": true
   },
   {
@@ -253,10 +253,10 @@
   },
   {
    "site": "Sapwood Cellars",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 1,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -269,10 +269,10 @@
   },
   {
    "site": "Barrington Tap & Table",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 13,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -286,7 +286,7 @@
   {
    "site": "City of Westminster events",
    "status": "ok",
-   "found": 3,
+   "found": 1,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
