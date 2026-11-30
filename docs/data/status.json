@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:33:47+00:00",
+ "updated": "2026-11-30T10:42:22+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -20,7 +20,7 @@
   {
    "site": "1623 Brewing",
    "status": "ok",
-   "found": 14,
+   "found": 13,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -116,7 +116,7 @@
   {
    "site": "Carroll County Arts Council events",
    "status": "ok",
-   "found": 19,
+   "found": 20,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 37,
+   "empty_runs": 38,
    "mapped": true
   },
   {
@@ -172,7 +172,7 @@
   {
    "site": "Rockwell Brewery",
    "status": "ok",
-   "found": 14,
+   "found": 13,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -229,10 +229,10 @@
   },
   {
    "site": "Manor Hill Brewing",
-   "status": "ok",
-   "found": 2,
+   "status": "empty this time (showing last results, 1 of 4)",
+   "found": 0,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -254,7 +254,7 @@
   {
    "site": "Sapwood Cellars",
    "status": "ok",
-   "found": 1,
+   "found": 0,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -285,13 +285,9 @@
   },
   {
    "site": "City of Westminster events",
-   "status": "error (showing last results)",
+   "status": "ok",
    "found": 1,
-   "errors": [
-    "https://westminstermd.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar: ConnectTimeout",
-    "https://westminstermd.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar: ConnectTimeout",
-    "https://westminstermd.gov/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar: ConnectTimeout"
-   ],
+   "errors": [],
    "empty_runs": 0,
    "mapped": true
   }
