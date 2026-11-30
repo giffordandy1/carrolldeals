@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:11:33+00:00",
+ "updated": "2026-11-30T02:33:47+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -108,7 +108,7 @@
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 31,
+   "found": 30,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -116,7 +116,7 @@
   {
    "site": "Carroll County Arts Council events",
    "status": "ok",
-   "found": 18,
+   "found": 19,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 36,
+   "empty_runs": 37,
    "mapped": true
   },
   {
@@ -180,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 16,
+   "found": 20,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -246,7 +246,7 @@
   {
    "site": "Victoria Gastro Pub",
    "status": "ok",
-   "found": 10,
+   "found": 12,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -270,7 +270,7 @@
   {
    "site": "Barrington Tap & Table",
    "status": "ok",
-   "found": 13,
+   "found": 14,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -285,9 +285,13 @@
   },
   {
    "site": "City of Westminster events",
-   "status": "ok",
+   "status": "error (showing last results)",
    "found": 1,
-   "errors": [],
+   "errors": [
+    "https://westminstermd.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar: ConnectTimeout",
+    "https://westminstermd.gov/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar: ConnectTimeout",
+    "https://westminstermd.gov/common/modules/iCalendar/iCalendar.aspx?catID=29&feed=calendar: ConnectTimeout"
+   ],
    "empty_runs": 0,
    "mapped": true
   }
