@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:42:22+00:00",
+ "updated": "2026-12-01T03:25:22+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -108,7 +108,7 @@
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 30,
+   "found": 31,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -116,7 +116,7 @@
   {
    "site": "Carroll County Arts Council events",
    "status": "ok",
-   "found": 20,
+   "found": 21,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 38,
+   "empty_runs": 39,
    "mapped": true
   },
   {
@@ -148,7 +148,7 @@
   {
    "site": "Brewer's Alley",
    "status": "ok",
-   "found": 9,
+   "found": 10,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -172,7 +172,7 @@
   {
    "site": "Rockwell Brewery",
    "status": "ok",
-   "found": 13,
+   "found": 19,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -229,10 +229,10 @@
   },
   {
    "site": "Manor Hill Brewing",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 2,
    "mapped": true
   },
   {
@@ -245,9 +245,11 @@
   },
   {
    "site": "Victoria Gastro Pub",
-   "status": "ok",
-   "found": 12,
-   "errors": [],
+   "status": "partial",
+   "found": 3,
+   "errors": [
+    "https://www.victoriagastropub.com/events/: HTTPStatusError 503"
+   ],
    "empty_runs": 0,
    "mapped": true
   },
@@ -256,7 +258,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
