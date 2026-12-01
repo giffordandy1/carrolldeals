@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:25:22+00:00",
+ "updated": "2026-12-01T11:32:55+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -20,7 +20,7 @@
   {
    "site": "1623 Brewing",
    "status": "ok",
-   "found": 13,
+   "found": 18,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 39,
+   "empty_runs": 40,
    "mapped": true
   },
   {
@@ -156,7 +156,7 @@
   {
    "site": "Monocacy Brewing Company",
    "status": "ok",
-   "found": 1,
+   "found": 7,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -230,9 +230,9 @@
   {
    "site": "Manor Hill Brewing",
    "status": "ok",
-   "found": 0,
+   "found": 13,
    "errors": [],
-   "empty_runs": 2,
+   "empty_runs": 0,
    "mapped": true
   },
   {
@@ -245,11 +245,9 @@
   },
   {
    "site": "Victoria Gastro Pub",
-   "status": "partial",
-   "found": 3,
-   "errors": [
-    "https://www.victoriagastropub.com/events/: HTTPStatusError 503"
-   ],
+   "status": "ok",
+   "found": 12,
+   "errors": [],
    "empty_runs": 0,
    "mapped": true
   },
@@ -258,7 +256,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 2,
    "mapped": true
   },
   {

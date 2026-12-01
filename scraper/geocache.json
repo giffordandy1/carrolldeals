@@ -294,6 +294,10 @@
  "john street quarters, 28 john street, westminster, md, 21157": null,
  "locust lane - 43 e. main st. across from the ccpl westminster westminster md 21157": null,
  "main street, mount airy, 110 s main street, mount airy, 21771": null,
+ "manor hill brewing, 4411 manor lane, ellicott city, md, 21042": {
+  "lat": 39.2503392,
+  "lng": -76.8850593
+ },
  "manor hill farm, 4411 manor lane, ellicott city, md, 21042": {
   "lat": 39.2503392,
   "lng": -76.8850593
