@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:32:55+00:00",
+ "updated": "2026-12-02T03:38:19+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -76,7 +76,7 @@
   {
    "site": "Downtown Sykesville Connection",
    "status": "ok",
-   "found": 8,
+   "found": 7,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -108,7 +108,7 @@
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 31,
+   "found": 29,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -116,7 +116,7 @@
   {
    "site": "Carroll County Arts Council events",
    "status": "ok",
-   "found": 21,
+   "found": 23,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 40,
+   "empty_runs": 41,
    "mapped": true
   },
   {
@@ -238,7 +238,7 @@
   {
    "site": "Manor Hill Tavern",
    "status": "ok",
-   "found": 4,
+   "found": 5,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -246,7 +246,7 @@
   {
    "site": "Victoria Gastro Pub",
    "status": "ok",
-   "found": 12,
+   "found": 13,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -254,9 +254,9 @@
   {
    "site": "Sapwood Cellars",
    "status": "ok",
-   "found": 0,
+   "found": 7,
    "errors": [],
-   "empty_runs": 2,
+   "empty_runs": 0,
    "mapped": true
   },
   {
