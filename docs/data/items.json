@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:52:45+00:00",
+ "updated": "2026-12-03T11:44:03+00:00",
  "items": [
   {
    "kind": "special",
@@ -102,40 +102,6 @@
    "lng": -76.9690372,
    "source": "E W Beck's Restaurant & Pub",
    "id": "43b987256d57"
-  },
-  {
-   "kind": "event",
-   "title": "Wine Down Wednesdays",
-   "description": "Repeats: 5 upcoming dates listed on their site. 🍷✨ Wine Down Wednesday ✨🍷Midweek never tasted so good at 1623 Brewing & Craft Culture! 🍾 25% Off All Wine Bottles🥖 $13 Specialty Flatbreads The perfect pairing to get you…",
-   "start": "2026-12-02T14:00",
-   "end": "2026-12-02T21:00",
-   "recurring": null,
-   "url": "https://1623brewing.com/event/wine-down-wednesdays/2026-12-02/",
-   "image": null,
-   "price": null,
-   "venue": "1623 Brewing Co. Taproom",
-   "address": "5975 Exchange Drive, Suite L, Eldersburg, MD, 21784",
-   "lat": 39.4163621,
-   "lng": -76.977291,
-   "source": "1623 Brewing",
-   "id": "04cc4e667925"
-  },
-  {
-   "kind": "event",
-   "title": "Trivia Wednesdays!",
-   "description": "Repeats: 4 upcoming dates listed on their site. Join us in the Taproom every Wednesday for Trivia Night with King Trivia at 6:30pm!",
-   "start": "2026-12-02T18:30",
-   "end": "2026-12-02T20:30",
-   "recurring": null,
-   "url": "https://1623brewing.com/event/trivia-wednesdays/2026-12-02/",
-   "image": "https://1623brewing.com/wp-content/uploads/2026/03/1623-Brewing-Starting-Post-3-2025-1.jpg",
-   "price": null,
-   "venue": "1623 Brewing Co. Taproom",
-   "address": "5975 Exchange Drive, Suite L, Eldersburg, MD, 21784",
-   "lat": 39.4163621,
-   "lng": -76.977291,
-   "source": "1623 Brewing",
-   "id": "de34f53fa566"
   },
   {
    "kind": "event",
@@ -1449,11 +1415,11 @@
   {
    "kind": "event",
    "title": "18th Annual Gallery of Gifts",
-   "description": "Repeats: 9 upcoming dates listed on their site. The 18th Annual Gallery of Gifts runs November 20 – December 20, 2026 during open business hours. Special open hours during our 29th Annual Festival of Wreaths and other Special Events. SHOP LOCAL & SHARE THE HOLIDAY SPIRIT! Featuring the handcrafted, one-of-a-kind, quality wares of dozens of local and regional artisans, our Tevis Gallery transformed into “Gallery of Gifts” is a unique feast for…",
-   "start": "2026-12-02",
+   "description": "Repeats: 8 upcoming dates listed on their site. The 18th Annual Gallery of Gifts runs November 20 – December 20, 2026 during open business hours. Special open hours during our 29th Annual Festival of Wreaths and other Special Events. SHOP LOCAL & SHARE THE HOLIDAY SPIRIT! Featuring the handcrafted, one-of-a-kind, quality wares of dozens of local and regional artisans, our Tevis Gallery transformed into “Gallery of Gifts” is a unique feast for…",
+   "start": "2026-12-03",
    "end": null,
    "recurring": null,
-   "url": "https://carrollcountytourism.org/event/1th-annual-gallery-of-gifts-2/2026-12-02/",
+   "url": "https://carrollcountytourism.org/event/1th-annual-gallery-of-gifts-2/2026-12-03/",
    "image": null,
    "price": null,
    "venue": "Carroll County Tourism events",
@@ -1461,7 +1427,7 @@
    "lat": 39.5774219,
    "lng": -76.998688,
    "source": "Carroll County Tourism events",
-   "id": "a6ae27aa3e78"
+   "id": "79aed6145000"
   },
   {
    "kind": "event",
@@ -1619,7 +1585,7 @@
   {
    "kind": "event",
    "title": "Farm Museum - Santa in the Schoolhouse",
-   "description": "Hands that Built the Holiday: Celebrating 60 years of the Carroll County Farm Museum Built in 1852–1853, the Carroll County Almshouse was more than a shelter — it was a community sustained by hard work, care, and craft. Every meal, every stitch, and every tool was made by hand. Santa will be in the Schoolhouse weekends only. Saturday and Sunday from 12 – 4 PM Admission: $10 -Family, $5 – Adults…",
+   "description": "Repeats: 3 upcoming dates listed on their site. Hands that Built the Holiday: Celebrating 60 years of the Carroll County Farm Museum Built in 1852–1853, the Carroll County Almshouse was more than a shelter — it was a community sustained by hard work, care, and craft. Every meal, every stitch, and every tool was made by hand. Santa will be in the Schoolhouse weekends only. Saturday and Sunday from 12 – 4 PM Admission: $10 -Family, $5 – Adults…",
    "start": "2026-12-05T12:00",
    "end": "2026-12-05T16:00",
    "recurring": null,
@@ -1683,23 +1649,6 @@
    "lng": -77.1549618,
    "source": "Carroll County Tourism events",
    "id": "57b8c0c6e640"
-  },
-  {
-   "kind": "event",
-   "title": "Farm Museum - Santa in the Schoolhouse",
-   "description": "Hands that Built the Holiday: Celebrating 60 years of the Carroll County Farm Museum Built in 1852–1853, the Carroll County Almshouse was more than a shelter — it was a community sustained by hard work, care, and craft. Every meal, every stitch, and every tool was made by hand. Santa will be in the Schoolhouse weekends only. Saturday and Sunday from 12 – 4 PM Admission: $10 -Family, $5 – Adults…",
-   "start": "2026-12-06T12:00",
-   "end": "2026-12-06T16:00",
-   "recurring": null,
-   "url": "https://carrollcountytourism.org/event/farm-museum-santa-in-the-schoolhouse/2026-12-06/",
-   "image": null,
-   "price": null,
-   "venue": "Carroll County Tourism events",
-   "address": "Carroll County Farm Museum, 500 South Center St, Westminster, MD, 21157",
-   "lat": 39.5578214,
-   "lng": -76.9923786,
-   "source": "Carroll County Tourism events",
-   "id": "f8a11f4c998b"
   },
   {
    "kind": "event",
@@ -2416,23 +2365,6 @@
    "id": "7d35de4a2f73"
   },
   {
-   "kind": "event",
-   "title": "Trivia Night",
-   "description": "Repeats: 5 upcoming dates listed on their site. Join us for Trivia, every Wednesday evening! Find your inner smarts and gather your smartest (and funnest) friends to test your noggins. You’ll be surrounded by good people and great beer to help you along. Win 1st, 2nd, OR 3rd place to see what you’ll win! Every Wednesday | 7pm – 9pm | MBC Taproom",
-   "start": "2026-12-02T19:00",
-   "end": "2026-12-02T21:00",
-   "recurring": null,
-   "url": "https://monocacybrewing.com/event/trivia-night/2026-12-02/",
-   "image": null,
-   "price": null,
-   "venue": "Monocacy Brewing Company",
-   "address": "MD",
-   "lat": 39.5162401,
-   "lng": -76.9382069,
-   "source": "Monocacy Brewing Company",
-   "id": "5244171f20f5"
-  },
-  {
    "kind": "special",
    "title": "All Hours Happy Hour",
    "description": "Repeats: 5 upcoming dates listed on their site. EVERY Thursday, EVERY hour is happy hour at Monocacy Brewing Co. 🍻 🤑 All draft beverages are just FIVE DOLLARS! You read it right. That’s $5 for every beer! Open to close. MBC beer is brewed for your pallets AND your wallets. Find out for yourself any (or every) Thursday of the month! The Alley Wagon food truck is here for the eats, with $5 Burger & Fries Monday – Thursday. We hear burgers pair…",
@@ -2499,6 +2431,23 @@
    "lng": -76.9382069,
    "source": "Monocacy Brewing Company",
    "id": "91a2a8b0b0d5"
+  },
+  {
+   "kind": "event",
+   "title": "Trivia Night",
+   "description": "Repeats: 4 upcoming dates listed on their site. Join us for Trivia, every Wednesday evening! Find your inner smarts and gather your smartest (and funnest) friends to test your noggins. You’ll be surrounded by good people and great beer to help you along. Win 1st, 2nd, OR 3rd place to see what you’ll win! Every Wednesday | 7pm – 9pm | MBC Taproom",
+   "start": "2026-12-09T19:00",
+   "end": "2026-12-09T21:00",
+   "recurring": null,
+   "url": "https://monocacybrewing.com/event/trivia-night/2026-12-09/",
+   "image": null,
+   "price": null,
+   "venue": "Monocacy Brewing Company",
+   "address": "MD",
+   "lat": 39.5162401,
+   "lng": -76.9382069,
+   "source": "Monocacy Brewing Company",
+   "id": "31249bf22e40"
   },
   {
    "kind": "event",
@@ -2941,23 +2890,6 @@
    "lng": -77.3807201,
    "source": "Rockwell Brewery",
    "id": "dbafb58e3518"
-  },
-  {
-   "kind": "event",
-   "title": "Open Mic Night",
-   "description": "Show up and take over our stage!",
-   "start": "2026-12-02T18:00",
-   "end": null,
-   "recurring": null,
-   "url": "https://www.sandboxbrewhouse.com/sandbox-home/open-mic-night-01-dw99d-9xp35",
-   "image": "https://images.squarespace-cdn.com/content/v1/671f0891696546050f847977/1756058564212-7P3J7N07XK7C4JGEI69R/Insta+posts-16.jpg",
-   "price": null,
-   "venue": "Sandbox Brewhouse",
-   "address": "800 N East Street, Suite 201, Frederick, MD 21701",
-   "lat": 39.4156101,
-   "lng": -77.4051539,
-   "source": "Sandbox Brewhouse",
-   "id": "7c9722669c96"
   },
   {
    "kind": "event",
@@ -3675,23 +3607,6 @@
   },
   {
    "kind": "event",
-   "title": "Happy Hour at Manor Hill Tavern",
-   "description": "Join us every Monday through Friday for our 3|4|5|6 Happy Hour at Manor Hill Tavern!$3 OFF apps, $4 drafts, $5 wines, $6 cocktails!",
-   "start": "2026-12-02T15:00",
-   "end": "2026-12-02T18:00",
-   "recurring": null,
-   "url": "https://www.manorhilltavern.com/event/happy-hour-mht/2026-12-02/",
-   "image": "https://www.manorhilltavern.com/wp-content/uploads/2026/06/mht-happy-hour.png",
-   "price": null,
-   "venue": "Manor Hill Tavern",
-   "address": "3733 Old Columbia Pike, Ellicott City, MD 21043",
-   "lat": 39.2670128,
-   "lng": -76.7987397,
-   "source": "Manor Hill Tavern",
-   "id": "13d5779a9b5d"
-  },
-  {
-   "kind": "event",
    "title": "Thoughtful Thursday at Manor Hill Tavern",
    "description": "Every Month, help Manor Hill Tavern donate to three incredible local charity organizations! With a purchase drop a token and support!",
    "start": "2026-12-03",
@@ -3726,20 +3641,20 @@
   },
   {
    "kind": "event",
-   "title": "Tini Tuesday at Victoria Gastro Pub",
-   "description": "Join us for Tini Tuesday at Victoria Gastro Pub! Every Tuesday, our signature martinis are 50% off available in the dining room and bar.",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
+   "title": "Happy Hour at Manor Hill Tavern",
+   "description": "Join us every Monday through Friday for our 3|4|5|6 Happy Hour at Manor Hill Tavern!$3 OFF apps, $4 drafts, $5 wines, $6 cocktails!",
+   "start": "2026-12-04T15:00",
+   "end": "2026-12-04T18:00",
    "recurring": null,
-   "url": "https://www.victoriagastropub.com/event/tini-tuesday-vgp/2026-12-01/",
-   "image": "https://www.victoriagastropub.com/wp-content/uploads/2026/01/vgp-2026-tini-tuesday-1-6-26-scaled.jpg",
+   "url": "https://www.manorhilltavern.com/event/happy-hour-mht/2026-12-04/",
+   "image": "https://www.manorhilltavern.com/wp-content/uploads/2026/06/mht-happy-hour.png",
    "price": null,
-   "venue": "Victoria Gastro Pub",
-   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
-   "lat": 39.2100458,
-   "lng": -76.800088,
-   "source": "Victoria Gastro Pub",
-   "id": "2f2b244b56a3"
+   "venue": "Manor Hill Tavern",
+   "address": "3733 Old Columbia Pike, Ellicott City, MD 21043",
+   "lat": 39.2670128,
+   "lng": -76.7987397,
+   "source": "Manor Hill Tavern",
+   "id": "25d0888ca5de"
   },
   {
    "kind": "event",
@@ -3893,6 +3808,23 @@
    "lng": -76.800088,
    "source": "Victoria Gastro Pub",
    "id": "b33bfabe71f5"
+  },
+  {
+   "kind": "event",
+   "title": "Wine Night at Victoria Gastro Pub",
+   "description": "Every Thursday enjoy any of our bottles of wine at 50% off! The perfect way to treat yourself before kicking off the weekend!",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "recurring": null,
+   "url": "https://www.victoriagastropub.com/event/wine-night-vgp/2026-12-10/",
+   "image": "https://www.victoriagastropub.com/wp-content/uploads/2026/01/vgp-wine-thursday-03272025-scaled.jpg",
+   "price": null,
+   "venue": "Victoria Gastro Pub",
+   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
+   "lat": 39.2100458,
+   "lng": -76.800088,
+   "source": "Victoria Gastro Pub",
+   "id": "23f1835b9710"
   },
   {
    "kind": "special",
@@ -4063,23 +3995,6 @@
    "lng": -77.0276051,
    "source": "Walker's Tap & Table",
    "id": "e1c2f9b74d65"
-  },
-  {
-   "end": null,
-   "url": "https://eatatbarrington.com/events/",
-   "image": "https://eatatbarrington.com/wp-content/uploads/2026/10/Live-Music-December-2026.jpg",
-   "price": null,
-   "venue": "Barrington Tap & Table",
-   "address": "2050 Marriottsville Road, Marriottsville, MD 21104",
-   "lat": 39.3154498,
-   "lng": -76.900113,
-   "kind": "event",
-   "title": "Live Music: Tim Morrison",
-   "description": "Live Music with Tim Morrison, 6pm to 9pm.",
-   "start": "2026-12-02T18:00",
-   "recurring": null,
-   "source": "Barrington Tap & Table",
-   "id": "8eaa7154168e"
   },
   {
    "end": null,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:52:45+00:00",
+ "updated": "2026-12-03T11:44:03+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -19,10 +19,10 @@
   },
   {
    "site": "1623 Brewing",
-   "status": "ok",
-   "found": 17,
+   "status": "empty this time (showing last results, 1 of 4)",
+   "found": 15,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -99,16 +99,16 @@
   },
   {
    "site": "Antrim 1844",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 4,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 28,
+   "found": 27,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 43,
+   "empty_runs": 44,
    "mapped": true
   },
   {
@@ -180,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 19,
+   "found": 18,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -195,10 +195,10 @@
   },
   {
    "site": "Olde Mother Brewing",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 3,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -270,7 +270,7 @@
   {
    "site": "Barrington Tap & Table",
    "status": "ok",
-   "found": 14,
+   "found": 13,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
