@@ -257,6 +257,7 @@
   "lng": -76.998688
  },
  "carroll community college, 1601 washington road, westminster, md, 21157": null,
+ "carroll communty college, 1601 washington road, westminster, md, 21157": null,
  "carroll county farm museum, 500 south center st, westminster, md, 21157": null,
  "carroll county public library, eldersburg branch, 6400 w. hemlock drive, eldersburg, md, 21784": null,
  "carroll county public library, taneytown branch, 10 grand drive, taneytown, md, 21787": null,
@@ -371,6 +372,10 @@
  "st. mary\u2019s united church of christ, 1441 e. mayberry rd, westminster, md, 21158": null,
  "st. paul methodist church \u2013 new windsor, 200 main st., new windsor, 21776": null,
  "st. paul united methodist church \u2013 new windsor, 200 main st., new windsor, 21776": null,
+ "st. paul\u2019s united church of christ, 17 bond street, westminster, 21157": {
+  "lat": 39.5756032,
+  "lng": -76.9981867
+ },
  "strawbridge shrine, 2650 strawbridge lane, new windsor, md, 21776": null,
  "suite 1, glenwood, md 21738": {
   "lat": 39.2875302,
