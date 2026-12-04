@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:11:34+00:00",
+ "updated": "2026-12-04T10:27:24+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -107,12 +107,9 @@
   },
   {
    "site": "Carroll County Tourism events",
-   "status": "error (showing last results)",
-   "found": 27,
-   "errors": [
-    "https://carrollcountytourism.org/events/list/?ical=1: ConnectTimeout",
-    "https://carrollcountytourism.org/events/list/page/2/?ical=1: ConnectTimeout"
-   ],
+   "status": "ok",
+   "found": 28,
+   "errors": [],
    "empty_runs": 0,
    "mapped": true
   },
@@ -137,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 45,
+   "empty_runs": 46,
    "mapped": true
   },
   {
@@ -183,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 18,
+   "found": 16,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -191,7 +188,7 @@
   {
    "site": "Steinhardt Brewing",
    "status": "ok",
-   "found": 18,
+   "found": 19,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -257,7 +254,7 @@
   {
    "site": "Sapwood Cellars",
    "status": "ok",
-   "found": 6,
+   "found": 7,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -273,7 +270,7 @@
   {
    "site": "Barrington Tap & Table",
    "status": "ok",
-   "found": 13,
+   "found": 12,
    "errors": [],
    "empty_runs": 0,
    "mapped": true

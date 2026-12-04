@@ -30,6 +30,10 @@
   "lat": 39.5748347,
   "lng": -76.9954038
  },
+ "1601 washington rd, westminster, md, 21157": {
+  "lat": 39.5659127,
+  "lng": -76.9875457
+ },
  "1601 washington road, westminster, md, 21157": {
   "lat": 39.5633427,
   "lng": -76.9882542
@@ -256,6 +260,7 @@
   "lat": 39.5774219,
   "lng": -76.998688
  },
+ "carroll community college scott theatre, 1601 washington rd, westminster, md, 21157": null,
  "carroll community college, 1601 washington road, westminster, md, 21157": null,
  "carroll communty college, 1601 washington road, westminster, md, 21157": null,
  "carroll county farm museum, 500 south center st, westminster, md, 21157": null,
