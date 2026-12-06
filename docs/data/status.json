@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:16:00+00:00",
+ "updated": "2026-12-06T02:25:44+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -76,7 +76,7 @@
   {
    "site": "Downtown Sykesville Connection",
    "status": "ok",
-   "found": 6,
+   "found": 5,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -108,7 +108,7 @@
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 30,
+   "found": 29,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 48,
+   "empty_runs": 49,
    "mapped": true
   },
   {
@@ -270,7 +270,7 @@
   {
    "site": "Barrington Tap & Table",
    "status": "ok",
-   "found": 12,
+   "found": 13,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -286,7 +286,7 @@
   {
    "site": "City of Westminster events",
    "status": "ok",
-   "found": 1,
+   "found": 2,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
