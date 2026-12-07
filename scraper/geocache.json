@@ -398,6 +398,7 @@
  },
  "the carroll arts center, 91 west main street, westminster, md, 21157": null,
  "union mills homestead, 3311 littlestown pike, westminster, md, 21158": null,
+ "various locations in carroll county, westminster, md, 21157": null,
  "w main sykesville, md 21784": {
   "lat": 39.3654056,
   "lng": -76.9690372
@@ -416,6 +417,10 @@
   "lng": -76.9924815
  },
  "westminster, md 21157": {
+  "lat": 39.5751717,
+  "lng": -76.9959168
+ },
+ "westminster, md, 21157": {
   "lat": 39.5751717,
   "lng": -76.9959168
  },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:13:20+00:00",
+ "updated": "2026-12-07T02:31:14+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -108,7 +108,7 @@
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 29,
+   "found": 27,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -116,7 +116,7 @@
   {
    "site": "Carroll County Arts Council events",
    "status": "ok",
-   "found": 26,
+   "found": 22,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 50,
+   "empty_runs": 51,
    "mapped": true
   },
   {
@@ -246,7 +246,7 @@
   {
    "site": "Victoria Gastro Pub",
    "status": "ok",
-   "found": 11,
+   "found": 13,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -270,7 +270,7 @@
   {
    "site": "Barrington Tap & Table",
    "status": "ok",
-   "found": 13,
+   "found": 14,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
