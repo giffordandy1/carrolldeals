@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:56:06+00:00",
+ "updated": "2026-12-09T12:55:27+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -76,7 +76,7 @@
   {
    "site": "Downtown Sykesville Connection",
    "status": "ok",
-   "found": 5,
+   "found": 3,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -108,7 +108,7 @@
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 28,
+   "found": 29,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 53,
+   "empty_runs": 54,
    "mapped": true
   },
   {
@@ -180,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 17,
+   "found": 16,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -188,7 +188,7 @@
   {
    "site": "Steinhardt Brewing",
    "status": "ok",
-   "found": 20,
+   "found": 21,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
