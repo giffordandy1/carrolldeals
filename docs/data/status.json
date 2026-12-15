@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:49:14+00:00",
+ "updated": "2026-12-15T20:25:37+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -19,10 +19,10 @@
   },
   {
    "site": "1623 Brewing",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 18,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -99,16 +99,16 @@
   },
   {
    "site": "Antrim 1844",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 3,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 32,
+   "found": 31,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -116,7 +116,7 @@
   {
    "site": "Carroll County Arts Council events",
    "status": "ok",
-   "found": 23,
+   "found": 24,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 59,
+   "empty_runs": 60,
    "mapped": true
   },
   {
@@ -156,7 +156,7 @@
   {
    "site": "Monocacy Brewing Company",
    "status": "ok",
-   "found": 7,
+   "found": 8,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -172,7 +172,7 @@
   {
    "site": "Rockwell Brewery",
    "status": "ok",
-   "found": 14,
+   "found": 15,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -180,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 12,
+   "found": 11,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -195,10 +195,10 @@
   },
   {
    "site": "Olde Mother Brewing",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 3,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -221,11 +221,9 @@
   },
   {
    "site": "Milkhouse Brewery",
-   "status": "error (showing last results)",
+   "status": "ok",
    "found": 1,
-   "errors": [
-    "https://www.milkhousebrewery.com/: ReadTimeout"
-   ],
+   "errors": [],
    "empty_runs": 0,
    "mapped": true
   },

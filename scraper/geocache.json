@@ -151,6 +151,10 @@
   "lat": 39.2503392,
   "lng": -76.8850593
  },
+ "4825 glenn dale rd, bowie, md, 20720": {
+  "lat": 38.9551137,
+  "lng": -76.8109999
+ },
  "495 south center street, westminster, md, 21157": {
   "lat": 39.5603453,
   "lng": -76.9916901
@@ -441,5 +445,6 @@
   "lng": -76.9959168
  },
  "winfield volunteer fire hall, 1320 w. old liberty road, sykesville, md, 21784": null,
+ "winners chapel maryland \u2013 faith dome, 4825 glenn dale rd, bowie, md, 20720": null,
  "winters mill high school, 560 gorsuch rd, westminster, md, 21157": null
 }
