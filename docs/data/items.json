@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:25:43+00:00",
+ "updated": "2026-12-19T15:03:40+00:00",
  "items": [
   {
    "kind": "special",
@@ -2397,6 +2397,23 @@
    "lng": -76.9333601,
    "source": "Big Greek Cafe (Eldersburg)",
    "id": "e37f312dcada"
+  },
+  {
+   "kind": "special",
+   "title": "GIVE $50, GET $10",
+   "description": "Purchase $50 in gift cards and get a $10 bonus. Treat everyone on your list to their favorite B-Dubs spread—and receive a little extra for yourself.",
+   "start": null,
+   "end": null,
+   "recurring": null,
+   "url": "https://www.buffalowildwings.com/promos/",
+   "image": null,
+   "price": null,
+   "venue": "Buffalo Wild Wings (Westminster)",
+   "address": "404 Englar Road, Westminster, MD 21157",
+   "lat": 39.5861668,
+   "lng": -76.9880519,
+   "source": "Buffalo Wild Wings (Westminster)",
+   "id": "4796aae5fd77"
   },
   {
    "kind": "special",
