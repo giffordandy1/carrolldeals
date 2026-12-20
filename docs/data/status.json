@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:32:53+00:00",
+ "updated": "2026-12-20T15:18:40+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -285,10 +285,10 @@
   },
   {
    "site": "City of Westminster events",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 0,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 2,
    "mapped": true
   }
  ]
