@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:21:47+00:00",
+ "updated": "2026-12-23T16:43:37+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -19,10 +19,10 @@
   },
   {
    "site": "1623 Brewing",
-   "status": "empty this time (showing last results, 2 of 4)",
-   "found": 17,
+   "status": "ok",
+   "found": 20,
    "errors": [],
-   "empty_runs": 2,
+   "empty_runs": 0,
    "mapped": true
   },
   {
@@ -99,10 +99,10 @@
   },
   {
    "site": "Antrim 1844",
-   "status": "empty this time (showing last results, 2 of 4)",
+   "status": "ok",
    "found": 3,
    "errors": [],
-   "empty_runs": 2,
+   "empty_runs": 0,
    "mapped": true
   },
   {
@@ -195,10 +195,10 @@
   },
   {
    "site": "Olde Mother Brewing",
-   "status": "empty this time (showing last results, 2 of 4)",
+   "status": "ok",
    "found": 5,
    "errors": [],
-   "empty_runs": 2,
+   "empty_runs": 0,
    "mapped": true
   },
   {
@@ -253,28 +253,26 @@
   },
   {
    "site": "Sapwood Cellars",
-   "status": "error (showing last results)",
-   "found": 1,
-   "errors": [
-    "https://www.sapwoodcellars.com/events/: RemoteProtocolError"
-   ],
+   "status": "ok",
+   "found": 2,
+   "errors": [],
    "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Walker's Tap & Table",
-   "status": "empty this time (showing last results, 2 of 4)",
+   "status": "ok",
    "found": 1,
    "errors": [],
-   "empty_runs": 2,
+   "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Barrington Tap & Table",
-   "status": "empty this time (showing last results, 2 of 4)",
+   "status": "ok",
    "found": 11,
    "errors": [],
-   "empty_runs": 2,
+   "empty_runs": 0,
    "mapped": true
   },
   {
@@ -288,9 +286,9 @@
   {
    "site": "City of Westminster events",
    "status": "ok",
-   "found": 0,
+   "found": 2,
    "errors": [],
-   "empty_runs": 7,
+   "empty_runs": 0,
    "mapped": true
   }
  ]

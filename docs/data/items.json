@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:21:47+00:00",
+ "updated": "2026-12-23T16:43:37+00:00",
  "items": [
   {
    "kind": "special",
@@ -156,6 +156,23 @@
   },
   {
    "kind": "event",
+   "title": "Hours 11am-7pm",
+   "description": "Christmas Eve! No Music Bingo.",
+   "start": "2026-12-24T11:00",
+   "end": "2026-12-24T19:00",
+   "recurring": null,
+   "url": "https://1623brewing.com/event/hours-11am-7pm/",
+   "image": null,
+   "price": null,
+   "venue": "1623 Brewing Co. Taproom",
+   "address": "5975 Exchange Drive, Suite L, Eldersburg, MD, 21784",
+   "lat": 39.4163621,
+   "lng": -76.977291,
+   "source": "1623 Brewing",
+   "id": "9ef64f279657"
+  },
+  {
+   "kind": "event",
    "title": "Burger Night Thursdays",
    "description": "Join us every Thursday for $11 Craft Smashburgers and brews that pair just right🍔✨ Start your weekend early with Thirsty Thursdays, cheers!",
    "start": "2026-12-24T14:00",
@@ -173,20 +190,20 @@
   },
   {
    "kind": "event",
-   "title": "Music Bingo Thursdays!",
-   "description": "Join us in the Taproom every Wednesday for Music Bingo with King Trivia at 6:30pm!",
-   "start": "2026-12-24T18:30",
-   "end": "2026-12-24T20:30",
+   "title": "Closed",
+   "description": "Merry Christmas!",
+   "start": "2026-12-25T00:00",
+   "end": "2026-12-25T23:59",
    "recurring": null,
-   "url": "https://1623brewing.com/event/music-bingo-thursdays/2026-12-24/",
-   "image": "https://1623brewing.com/wp-content/uploads/2026/03/1623-Brewing-Starting-Post-3-2025-1-1.jpg",
+   "url": "https://1623brewing.com/event/closed/",
+   "image": null,
    "price": null,
    "venue": "1623 Brewing Co. Taproom",
    "address": "5975 Exchange Drive, Suite L, Eldersburg, MD, 21784",
    "lat": 39.4163621,
    "lng": -76.977291,
    "source": "1623 Brewing",
-   "id": "37f5a226c169"
+   "id": "0b2e43e5e3fb"
   },
   {
    "kind": "event",
@@ -275,6 +292,23 @@
   },
   {
    "kind": "event",
+   "title": "Hours 2pm-8pm",
+   "description": "New Years Eve! No Music Bingo.",
+   "start": "2026-12-31T14:00",
+   "end": "2026-12-31T20:00",
+   "recurring": null,
+   "url": "https://1623brewing.com/event/hours-2pm-8pm/",
+   "image": null,
+   "price": null,
+   "venue": "1623 Brewing Co. Taproom",
+   "address": "5975 Exchange Drive, Suite L, Eldersburg, MD, 21784",
+   "lat": 39.4163621,
+   "lng": -76.977291,
+   "source": "1623 Brewing",
+   "id": "3fbeb2017334"
+  },
+  {
+   "kind": "event",
    "title": "Music Bingo Thursdays!",
    "description": "Join us in the Taproom every Wednesday for Music Bingo with King Trivia at 6:30pm!",
    "start": "2026-12-31T18:30",
@@ -289,6 +323,23 @@
    "lng": -76.977291,
    "source": "1623 Brewing",
    "id": "8a9f52272541"
+  },
+  {
+   "kind": "event",
+   "title": "Regular Hours!",
+   "description": "Open 11:30am-10pm - Let\\'s celebrate the New Year together!",
+   "start": "2027-01-01T00:00",
+   "end": "2027-01-01T23:59",
+   "recurring": null,
+   "url": "https://1623brewing.com/event/regular-hours/",
+   "image": null,
+   "price": null,
+   "venue": "1623 Brewing Co. Taproom",
+   "address": "5975 Exchange Drive, Suite L, Eldersburg, MD, 21784",
+   "lat": 39.4163621,
+   "lng": -76.977291,
+   "source": "1623 Brewing",
+   "id": "397f734d4a97"
   },
   {
    "kind": "special",
@@ -3284,23 +3335,6 @@
   },
   {
    "kind": "event",
-   "title": "Tini Tuesday at Victoria Gastro Pub",
-   "description": "Join us for Tini Tuesday at Victoria Gastro Pub! Every Tuesday, our signature martinis are 50% off available in the dining room and bar.",
-   "start": "2026-12-22",
-   "end": "2026-12-23",
-   "recurring": null,
-   "url": "https://www.victoriagastropub.com/event/tini-tuesday-vgp/2026-12-22/",
-   "image": "https://www.victoriagastropub.com/wp-content/uploads/2026/01/vgp-2026-tini-tuesday-1-6-26-scaled.jpg",
-   "price": null,
-   "venue": "Victoria Gastro Pub",
-   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
-   "lat": 39.2100458,
-   "lng": -76.800088,
-   "source": "Victoria Gastro Pub",
-   "id": "3f95b3479110"
-  },
-  {
-   "kind": "event",
    "title": "Burger Night at Victoria Gastro Pub",
    "description": "Every Wednesday after 5pm, build your own Black Angus Burger for just $10 (with fries included) or enjoy our weekly $10 chef special burger.",
    "start": "2026-12-23",
@@ -3453,6 +3487,23 @@
    "id": "c071df41658b"
   },
   {
+   "kind": "event",
+   "title": "New Year’s at Victoria Gastro Pub",
+   "description": "New Year\\'s Eve falls on a Thursday this year, so you can enjoy 50% OFF all of our bottles of wine, plus food and drink specials.",
+   "start": "2026-12-31",
+   "end": "2027-01-02",
+   "recurring": null,
+   "url": "https://www.victoriagastropub.com/event/new-years-2027/",
+   "image": "https://www.victoriagastropub.com/wp-content/uploads/2026/12/vgp-new-years-banner.png",
+   "price": null,
+   "venue": "Victoria Gastro Pub",
+   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
+   "lat": 39.2100458,
+   "lng": -76.800088,
+   "source": "Victoria Gastro Pub",
+   "id": "406b6b368435"
+  },
+  {
    "kind": "special",
    "title": "Wednesday: BURGER NIGHT",
    "description": "BURGER NIGHT; Customizable Black Angus Burgers with fries starting at $10. Dine In Only.; ~; THURSDAY: WINE DAY; Half priced wine bottles ALL DAY. Dine in Only.; ~",
@@ -3502,6 +3553,23 @@
    "lng": -76.800395,
    "source": "Victoria Gastro Pub",
    "id": "6692c2cfe495"
+  },
+  {
+   "kind": "event",
+   "title": "Slush Shoveler, Farcaster, MOSAIC Max, and Frivol!",
+   "description": "Starting Wednesday, 12/23/26 at Noon we will have: Slush Shoveler (5.6% British Winter Ale), Farcaster (6.5% West Coast IPA with Amarillo and Citra Cryo), MOSAIC Max (10.2% TIPA with Mosaic,",
+   "start": "2026-12-23T12:00",
+   "end": "2026-12-27T20:00",
+   "recurring": null,
+   "url": "https://sapwoodcellars.com/events/",
+   "image": "https://i0.wp.com/sapwoodcellars.com/wp-content/uploads/2024/12/mosaic-max-label.png?fit=290%2C300&ssl=1",
+   "price": null,
+   "venue": "Sapwood Cellars Brewery",
+   "address": "8980 MD-108 Ste MNO Columbia, MD 21045",
+   "lat": 39.229533,
+   "lng": -76.8234465,
+   "source": "Sapwood Cellars",
+   "id": "26b7131d0756"
   },
   {
    "kind": "event",
@@ -3740,6 +3808,40 @@
    "lng": -76.893138,
    "source": "Fiamata",
    "id": "bfb3be84a670"
+  },
+  {
+   "kind": "event",
+   "title": "Irish Celebration & Celtic Run Fest",
+   "description": "https://westminstermd.gov/calendar.aspx?EID=4669",
+   "start": "2027-03-13T08:00",
+   "end": "2027-03-13T12:00",
+   "recurring": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24",
+   "image": null,
+   "price": null,
+   "venue": "City of Westminster events",
+   "address": "- Westminster MD 21157",
+   "lat": 39.5751717,
+   "lng": -76.9959168,
+   "source": "City of Westminster events",
+   "id": "5feaa86957fe"
+  },
+  {
+   "kind": "event",
+   "title": "Eggciting Easter Egg Hunt",
+   "description": "https://westminstermd.gov/calendar.aspx?EID=4670",
+   "start": "2027-03-20",
+   "end": null,
+   "recurring": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24",
+   "image": null,
+   "price": null,
+   "venue": "City of Westminster events",
+   "address": "- Westminster MD 21157",
+   "lat": 39.5751717,
+   "lng": -76.9959168,
+   "source": "City of Westminster events",
+   "id": "4dfc4297b5a6"
   }
  ]
 }
