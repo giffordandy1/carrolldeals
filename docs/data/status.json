@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:30:50+00:00",
+ "updated": "2026-12-24T16:37:21+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -19,10 +19,10 @@
   },
   {
    "site": "1623 Brewing",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 18,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -99,10 +99,10 @@
   },
   {
    "site": "Antrim 1844",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 3,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -195,10 +195,10 @@
   },
   {
    "site": "Olde Mother Brewing",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 5,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -253,26 +253,28 @@
   },
   {
    "site": "Sapwood Cellars",
-   "status": "ok",
+   "status": "error (showing last results)",
    "found": 2,
-   "errors": [],
+   "errors": [
+    "https://www.sapwoodcellars.com/events/: RemoteProtocolError"
+   ],
    "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Walker's Tap & Table",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 1,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
    "site": "Barrington Tap & Table",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 10,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
