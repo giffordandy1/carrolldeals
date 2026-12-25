@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:45:10+00:00",
+ "updated": "2026-12-25T16:41:04+00:00",
  "items": [
   {
    "kind": "special",
@@ -3148,23 +3148,6 @@
   },
   {
    "kind": "event",
-   "title": "Wine Night at Victoria Gastro Pub",
-   "description": "Every Thursday enjoy any of our bottles of wine at 50% off! The perfect way to treat yourself before kicking off the weekend!",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
-   "recurring": null,
-   "url": "https://www.victoriagastropub.com/event/wine-night-vgp/2026-12-24/",
-   "image": "https://www.victoriagastropub.com/wp-content/uploads/2026/01/vgp-wine-thursday-03272025-scaled.jpg",
-   "price": null,
-   "venue": "Victoria Gastro Pub",
-   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
-   "lat": 39.2100458,
-   "lng": -76.800088,
-   "source": "Victoria Gastro Pub",
-   "id": "ce5c1af430b1"
-  },
-  {
-   "kind": "event",
    "title": "Victoria Gastro Pub CLOSED on Christmas Day",
    "description": "Victoria Gastro Pub will be closed on Christmas Day so our staff can enjoy the holiday with their loved ones. We will reopen for normal business hours on December 26th.",
    "start": "2026-12-25",
@@ -3200,7 +3183,7 @@
   {
    "kind": "event",
    "title": "VGP Miles for Mimosas",
-   "description": "Calling all runners! If you are looking for a fun weekend run club that rewards you with Mimosas, then we\\'ve got great news for you!",
+   "description": "Repeats: 3 upcoming dates listed on their site. Calling all runners! If you are looking for a fun weekend run club that rewards you with Mimosas, then we\\'ve got great news for you!",
    "start": "2026-12-27T09:30",
    "end": "2026-12-27T14:00",
    "recurring": null,
@@ -3298,23 +3281,6 @@
    "lng": -76.800088,
    "source": "Victoria Gastro Pub",
    "id": "406b6b368435"
-  },
-  {
-   "kind": "event",
-   "title": "VGP Miles for Mimosas",
-   "description": "Calling all runners! If you are looking for a fun weekend run club that rewards you with Mimosas, then we\\'ve got great news for you!",
-   "start": "2027-01-03T09:30",
-   "end": "2027-01-03T14:00",
-   "recurring": null,
-   "url": "https://www.victoriagastropub.com/event/miles4mimosas/2027-01-03/",
-   "image": "https://www.victoriagastropub.com/wp-content/uploads/2026/04/miles-for-mimosas.png",
-   "price": null,
-   "venue": "Victoria Gastro Pub",
-   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
-   "lat": 39.2100458,
-   "lng": -76.800088,
-   "source": "Victoria Gastro Pub",
-   "id": "a265a162c55c"
   },
   {
    "kind": "special",
