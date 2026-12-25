@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:37:21+00:00",
+ "updated": "2026-12-25T07:45:10+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -19,10 +19,10 @@
   },
   {
    "site": "1623 Brewing",
-   "status": "empty this time (showing last results, 1 of 4)",
-   "found": 18,
+   "status": "ok",
+   "found": 15,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
@@ -99,16 +99,16 @@
   },
   {
    "site": "Antrim 1844",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 3,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Carroll County Tourism events",
    "status": "ok",
-   "found": 21,
+   "found": 20,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -156,7 +156,7 @@
   {
    "site": "Monocacy Brewing Company",
    "status": "ok",
-   "found": 9,
+   "found": 8,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -180,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 10,
+   "found": 9,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -195,10 +195,10 @@
   },
   {
    "site": "Olde Mother Brewing",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 5,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
@@ -253,28 +253,26 @@
   },
   {
    "site": "Sapwood Cellars",
-   "status": "error (showing last results)",
+   "status": "ok",
    "found": 2,
-   "errors": [
-    "https://www.sapwoodcellars.com/events/: RemoteProtocolError"
-   ],
+   "errors": [],
    "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Walker's Tap & Table",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 1,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Barrington Tap & Table",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 10,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
