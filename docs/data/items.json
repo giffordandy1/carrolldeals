@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:41:04+00:00",
+ "updated": "2026-12-26T07:23:10+00:00",
  "items": [
   {
    "kind": "special",
@@ -119,23 +119,6 @@
    "lng": -76.9690372,
    "source": "E W Beck's Restaurant & Pub",
    "id": "43b987256d57"
-  },
-  {
-   "kind": "event",
-   "title": "Closed",
-   "description": "Merry Christmas!",
-   "start": "2026-12-25T00:00",
-   "end": "2026-12-25T23:59",
-   "recurring": null,
-   "url": "https://1623brewing.com/event/closed/",
-   "image": null,
-   "price": null,
-   "venue": "1623 Brewing Co. Taproom",
-   "address": "5975 Exchange Drive, Suite L, Eldersburg, MD, 21784",
-   "lat": 39.4163621,
-   "lng": -76.977291,
-   "source": "1623 Brewing",
-   "id": "0b2e43e5e3fb"
   },
   {
    "kind": "event",
@@ -2094,23 +2077,6 @@
   },
   {
    "kind": "event",
-   "title": "Christmas Day",
-   "description": "Closed for Christmas Day so our staff can enjoy the holiday with family. Merry Christmas!",
-   "start": "2026-12-25T11:00",
-   "end": "2026-12-25T23:00",
-   "recurring": null,
-   "url": "https://brewers-alley.com/event/christmas-day/",
-   "image": "https://brewers-alley.com/wp-content/uploads/2026/11/Christmas-Day.png",
-   "price": null,
-   "venue": "Brewer's Alley",
-   "address": "124 N Market Street, Frederick, MD 21701",
-   "lat": 39.4160562,
-   "lng": -77.4104247,
-   "source": "Brewer's Alley",
-   "id": "7fd5e8917a93"
-  },
-  {
-   "kind": "event",
    "title": "NFL: Sunday",
    "description": "",
    "start": "2026-12-27T13:00",
@@ -2261,6 +2227,23 @@
    "lng": -77.4104247,
    "source": "Brewer's Alley",
    "id": "a389806f5629"
+  },
+  {
+   "kind": "event",
+   "title": "Closed For Business",
+   "description": "",
+   "start": "2027-01-04T00:00",
+   "end": "2027-01-04T23:59",
+   "recurring": null,
+   "url": "https://brewers-alley.com/event/closed-for-business/",
+   "image": "https://brewers-alley.com/wp-content/uploads/2026/12/Closed-for-Business-1.png",
+   "price": null,
+   "venue": "Brewer's Alley",
+   "address": "124 N Market Street, Frederick, MD 21701",
+   "lat": 39.4160562,
+   "lng": -77.4104247,
+   "source": "Brewer's Alley",
+   "id": "e9e64cc7f8d7"
   },
   {
    "kind": "event",
@@ -3063,23 +3046,6 @@
   },
   {
    "kind": "event",
-   "title": "Manor Hill Tavern CLOSED on Christmas Day",
-   "description": "Manor Hill Tavern will be closed on Christmas Day so our staff can enjoy the holiday with their loved ones. We will reopen for normal business hours on December 26th.",
-   "start": "2026-12-25",
-   "end": "2026-12-26",
-   "recurring": null,
-   "url": "https://www.manorhilltavern.com/event/manor-hill-tavern-closed-on-christmas-day/",
-   "image": null,
-   "price": null,
-   "venue": "Manor Hill Tavern",
-   "address": "3733 Old Columbia Pike, Ellicott City, MD 21043",
-   "lat": 39.2670128,
-   "lng": -76.7987397,
-   "source": "Manor Hill Tavern",
-   "id": "872c88e967a1"
-  },
-  {
-   "kind": "event",
    "title": "Sunday Night Football Happy Hour at Manor Hill Tavern",
    "description": "Join us every Sunday throughout the NFL season for our 3|4|5|6 Happy Hour at Manor Hill Tavern! Sound will be on in the bar!",
    "start": "2026-12-27",
@@ -3145,6 +3111,23 @@
    "lng": -76.7987397,
    "source": "Manor Hill Tavern",
    "id": "8eb0cb521900"
+  },
+  {
+   "kind": "event",
+   "title": "Going for a Beer Run!",
+   "description": "Every Tuesday meet Manor Hill Tavern by 5:30pm as we’ll head out on the Trolley Trail & then return for a free beer!",
+   "start": "2026-12-29T17:30",
+   "end": "2026-12-29T21:00",
+   "recurring": null,
+   "url": "https://www.manorhilltavern.com/event/beer-run/2026-12-29/",
+   "image": "https://www.manorhilltavern.com/wp-content/uploads/2026/01/mht-beer-run-169-scaled.jpg",
+   "price": null,
+   "venue": "Manor Hill Tavern",
+   "address": "3733 Old Columbia Pike, Ellicott City, MD 21043",
+   "lat": 39.2670128,
+   "lng": -76.7987397,
+   "source": "Manor Hill Tavern",
+   "id": "d1f5999c6939"
   },
   {
    "kind": "event",
