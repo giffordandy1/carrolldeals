@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:23:10+00:00",
+ "updated": "2026-12-26T15:46:48+00:00",
  "items": [
   {
    "kind": "special",
@@ -3131,23 +3131,6 @@
   },
   {
    "kind": "event",
-   "title": "Victoria Gastro Pub CLOSED on Christmas Day",
-   "description": "Victoria Gastro Pub will be closed on Christmas Day so our staff can enjoy the holiday with their loved ones. We will reopen for normal business hours on December 26th.",
-   "start": "2026-12-25",
-   "end": "2026-12-26",
-   "recurring": null,
-   "url": "https://www.victoriagastropub.com/event/victoria-gastro-pub-closed-on-christmas-day/",
-   "image": null,
-   "price": null,
-   "venue": "Victoria Gastro Pub",
-   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
-   "lat": 39.2100458,
-   "lng": -76.800088,
-   "source": "Victoria Gastro Pub",
-   "id": "564b98964b0f"
-  },
-  {
-   "kind": "event",
    "title": "Brunch at Victoria Gastro Pub",
    "description": "Every Saturday and Sunday from 10am to 2pm enjoy our incredible brunch offerings! Lunch selection available as well. See you this weekend!",
    "start": "2026-12-26T10:00",
@@ -3166,7 +3149,7 @@
   {
    "kind": "event",
    "title": "VGP Miles for Mimosas",
-   "description": "Repeats: 3 upcoming dates listed on their site. Calling all runners! If you are looking for a fun weekend run club that rewards you with Mimosas, then we\\'ve got great news for you!",
+   "description": "Repeats: 4 upcoming dates listed on their site. Calling all runners! If you are looking for a fun weekend run club that rewards you with Mimosas, then we\\'ve got great news for you!",
    "start": "2026-12-27T09:30",
    "end": "2026-12-27T14:00",
    "recurring": null,
