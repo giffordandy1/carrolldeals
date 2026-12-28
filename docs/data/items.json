@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:18:02+00:00",
+ "updated": "2026-12-28T20:09:38+00:00",
  "items": [
   {
    "kind": "special",
@@ -2417,6 +2417,23 @@
   },
   {
    "kind": "event",
+   "title": "Comedy",
+   "description": "1/7 - Thursday COMEDY NIGHT! Ticketed Event - Go to our calendar page and click on the link to get yours today! 7PM",
+   "start": "2027-01-07T19:00",
+   "end": null,
+   "recurring": null,
+   "url": "https://www.rockwellbrewery.com/",
+   "image": null,
+   "price": null,
+   "venue": "Rockwell Brewery",
+   "address": "8411 Broadband Drive, Suite K, Frederick, MD 21701",
+   "lat": 39.4403691,
+   "lng": -77.3807201,
+   "source": "Rockwell Brewery",
+   "id": "30bcd4454971"
+  },
+  {
+   "kind": "event",
    "title": "The Scrawl Band",
    "description": "1/8 - The Scrawl Band - Classic Rock / Jam Band - 7:30pm",
    "start": "2027-01-08T19:30",
@@ -2516,6 +2533,23 @@
    "lng": -77.3807201,
    "source": "Rockwell Brewery",
    "id": "fc803e3bc944"
+  },
+  {
+   "kind": "event",
+   "title": "Punk Rock FLEA MARKET Noon",
+   "description": "3/7 - Punk Rock FLEA MARKET Noon",
+   "start": "2027-03-07",
+   "end": null,
+   "recurring": null,
+   "url": "https://www.rockwellbrewery.com/",
+   "image": null,
+   "price": null,
+   "venue": "Rockwell Brewery",
+   "address": "8411 Broadband Drive, Suite K, Frederick, MD 21701",
+   "lat": 39.4403691,
+   "lng": -77.3807201,
+   "source": "Rockwell Brewery",
+   "id": "cdda822ea644"
   },
   {
    "kind": "event",
