@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:20:51+00:00",
+ "updated": "2026-12-28T08:18:02+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -20,7 +20,7 @@
   {
    "site": "1623 Brewing",
    "status": "ok",
-   "found": 14,
+   "found": 13,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -156,7 +156,7 @@
   {
    "site": "Monocacy Brewing Company",
    "status": "ok",
-   "found": 6,
+   "found": 5,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -180,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 12,
+   "found": 15,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -188,7 +188,7 @@
   {
    "site": "Steinhardt Brewing",
    "status": "ok",
-   "found": 6,
+   "found": 4,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -229,10 +229,10 @@
   },
   {
    "site": "Manor Hill Brewing",
-   "status": "ok",
-   "found": 1,
+   "status": "empty this time (showing last results, 1 of 4)",
+   "found": 0,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -246,7 +246,7 @@
   {
    "site": "Victoria Gastro Pub",
    "status": "ok",
-   "found": 9,
+   "found": 7,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -254,7 +254,7 @@
   {
    "site": "Sapwood Cellars",
    "status": "ok",
-   "found": 2,
+   "found": 1,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
