@@ -46,6 +46,10 @@
   "lat": 39.5633427,
   "lng": -76.9882542
  },
+ "1781 n market st, frederick, md, 21701": {
+  "lat": 39.4403205,
+  "lng": -77.3989904
+ },
  "1781 n market street, frederick, md 21701": {
   "lat": 39.4403205,
   "lng": -77.3989904
@@ -362,6 +366,7 @@
  },
  "md-108 ste mno columbia, md 21045": null,
  "meadowbranch church coffeehouse, (corner of rt.140 and royer road), westminster, maryland, 21158": null,
+ "monocacy brewing co. tasting room, 1781 n market st, frederick, md, 21701": null,
  "monocacy brewing company, 1781 north market street, frederick, md, 21701": {
   "lat": 39.4403205,
   "lng": -77.3989904
