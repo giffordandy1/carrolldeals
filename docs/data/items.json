@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:50:32+00:00",
+ "updated": "2027-01-02T16:24:24+00:00",
  "items": [
   {
    "kind": "special",
@@ -3607,25 +3607,8 @@
   },
   {
    "kind": "event",
-   "title": "New Year’s at Victoria Gastro Pub",
-   "description": "New Year\\'s Eve falls on a Thursday this year, so you can enjoy 50% OFF all of our bottles of wine, plus food and drink specials.",
-   "start": "2026-12-31",
-   "end": "2027-01-02",
-   "recurring": null,
-   "url": "https://www.victoriagastropub.com/event/new-years-2027/",
-   "image": "https://www.victoriagastropub.com/wp-content/uploads/2026/12/vgp-new-years-banner.png",
-   "price": null,
-   "venue": "Victoria Gastro Pub",
-   "address": "8201 Snowden River Parkway, Columbia, MD, 21045",
-   "lat": 39.2100458,
-   "lng": -76.800088,
-   "source": "Victoria Gastro Pub",
-   "id": "406b6b368435"
-  },
-  {
-   "kind": "event",
    "title": "VGP Miles for Mimosas",
-   "description": "Repeats: 9 upcoming dates listed on their site. Calling all runners! If you are looking for a fun weekend run club that rewards you with Mimosas, then we\\'ve got great news for you!",
+   "description": "Repeats: 10 upcoming dates listed on their site. Calling all runners! If you are looking for a fun weekend run club that rewards you with Mimosas, then we\\'ve got great news for you!",
    "start": "2027-01-03T09:30",
    "end": "2027-01-03T14:00",
    "recurring": null,

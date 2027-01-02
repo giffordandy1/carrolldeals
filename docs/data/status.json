@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:50:32+00:00",
+ "updated": "2027-01-02T16:24:24+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -203,10 +203,10 @@
   },
   {
    "site": "Smoketown Brewing Station",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "empty this time (showing last results, 2 of 4)",
    "found": 1,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 2,
    "mapped": true
   },
   {
@@ -246,33 +246,33 @@
   {
    "site": "Victoria Gastro Pub",
    "status": "ok",
-   "found": 5,
+   "found": 4,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Sapwood Cellars",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 3,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Walker's Tap & Table",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 1,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
    "site": "Barrington Tap & Table",
-   "status": "empty this time (showing last results, 1 of 4)",
+   "status": "ok",
    "found": 19,
    "errors": [],
-   "empty_runs": 1,
+   "empty_runs": 0,
    "mapped": true
   },
   {
