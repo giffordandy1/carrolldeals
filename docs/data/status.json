@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:34:28+00:00",
+ "updated": "2027-01-02T07:50:32+00:00",
  "sites": [
   {
    "site": "The Local Motive",
@@ -20,7 +20,7 @@
   {
    "site": "1623 Brewing",
    "status": "ok",
-   "found": 15,
+   "found": 14,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -180,7 +180,7 @@
   {
    "site": "Sandbox Brewhouse",
    "status": "ok",
-   "found": 15,
+   "found": 18,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -203,10 +203,10 @@
   },
   {
    "site": "Smoketown Brewing Station",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 1,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
@@ -230,7 +230,7 @@
   {
    "site": "Manor Hill Brewing",
    "status": "ok",
-   "found": 9,
+   "found": 8,
    "errors": [],
    "empty_runs": 0,
    "mapped": true
@@ -253,26 +253,26 @@
   },
   {
    "site": "Sapwood Cellars",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 3,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
    "site": "Walker's Tap & Table",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 1,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
    "site": "Barrington Tap & Table",
-   "status": "ok",
+   "status": "empty this time (showing last results, 1 of 4)",
    "found": 19,
    "errors": [],
-   "empty_runs": 0,
+   "empty_runs": 1,
    "mapped": true
   },
   {
